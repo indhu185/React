@@ -1,0 +1,16 @@
+component is bulifing blocks to create ui ..eg:navbar,login,sign 
+resuable ..once u create component we can use multiple times 
+component have state 
+      state means data 
+      if one data is stored in component 1 will send our data to  component 2 is called props 
+component return jsx 
+      2 type of component 
+           functional,class
+functional like js function
+functional=stateless(other library)define props
+class=statefull(own property and method)oops object template (this)
+
+
+function ui change aaga the hooks 
+    function use hooks from related logic  
+      usestate()=state create and manage (ui)
